@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wapadaarwapadaar-coder.github.io/mastoura-furniture-website/sitemap.xml
