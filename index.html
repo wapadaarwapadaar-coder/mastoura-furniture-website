@@ -1,33 +1,27 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="مستورة العتيبي للمفروشات - أثاث ومفروشات بتصاميم راقية في الرياض">
-<title>مستورة العتيبي للمفروشات | الرياض</title>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="مستورة العتيبي للمفروشات - أثاث ومفروشات راقية في الرياض"><title>مستورة العتيبي للمفروشات | الرياض</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#29251f;--gold:#b89455;--cream:#f7f3ec;--paper:#fffdf9;--muted:#756e63}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
-header{background:#211f1b;color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{font-size:1.35rem;font-weight:bold;color:#e4c58d}nav{display:flex;gap:18px;flex-wrap:wrap}a{color:inherit;text-decoration:none}nav a:hover{color:#e4c58d}
-.hero{padding:78px 7%;background:linear-gradient(110deg,rgba(24,22,19,.9),rgba(24,22,19,.48)),url('assets/hero.jpg') center/cover;color:white;min-height:390px;display:flex;align-items:center}
-.hero h1{font-size:clamp(2rem,5vw,3.7rem);margin:0 0 12px}.hero p{max-width:620px;color:#eee}.btn{display:inline-block;background:var(--gold);color:#211f1b;padding:10px 22px;border-radius:4px;font-weight:bold;margin:8px 5px 0 0}
-section{padding:48px 6%}.section-head{text-align:center;margin-bottom:26px}.section-head h2{margin:0;font-size:2rem}.section-head p{color:var(--muted);margin:4px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:var(--paper);border:1px solid #e9e1d5;overflow:hidden;border-radius:8px;transition:.2s}.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px #33271912}
-.card img{width:100%;height:185px;object-fit:cover;background:#e9e1d5;display:block}.card h3{margin:12px 15px 2px}.card p{margin:0 15px 14px;color:var(--muted);font-size:.9rem}.card a{color:#8c6936;font-weight:bold}
-.about{background:#eee7dc;text-align:center}.about p{max-width:760px;margin:10px auto;color:#5f584f}
-footer{background:#211f1b;color:#eee;text-align:center;padding:28px 15px}footer small{color:#c9bda9}
-@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:55px 6%}}
-</style></head>
-<body>
-<header><a class="brand" href="index.html">مستورة العتيبي للمفروشات</a><nav><a href="#categories">الأقسام</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></nav></header>
-<main>
-<div class="hero"><div><h1>أناقة منزلك تبدأ من هنا</h1><p>اكتشفوا تشكيلتنا من المفروشات والأثاث المصمم بعناية، واختاروا ما يناسب ذوقكم ومنزلكم.</p><a class="btn" href="#categories">تصفح الأقسام</a><a class="btn" href="https://wa.me/966503690572">اطلب عبر واتساب</a></div></div>
-<section id="categories"><div class="section-head"><h2>أقسام منتجاتنا</h2><p>اختر القسم لمشاهدة الصور والتفاصيل</p></div><div class="grid" id="categoryGrid"></div></section>
-<section class="about" id="about"><div class="section-head"><h2>مستورة العتيبي للمفروشات</h2></div><p>نقدم لكم خيارات متنوعة من المفروشات والأثاث لتجهيز المنزل بلمسة راقية. يسعدنا استقبال استفساراتكم وطلباتكم عبر واتساب.</p></section>
-</main>
-<footer id="contact"><strong>مستورة العتيبي للمفروشات</strong><p>الرياض - حي المهدية</p><a class="btn" href="https://wa.me/966503690572">تواصل واتساب 0503690572</a><br><small>© مستورة العتيبي للمفروشات</small></footer>
-<script>
-const categories=[["مساند","مساند","pillows"],["جلسات","جلسات","majlis"],["كنب","كنب","sofas"],["كراسي","كراسي","chairs"],["ستاير","ستاير","curtains"],["سرير","سرير","beds"],["طاولات","طاولات","tables"],["مخدات","مخدات","cushions"],["مراكي","مراكي","armrests"],["رول ستائر","رول ستائر","roller-blinds"]];
-document.getElementById("categoryGrid").innerHTML=categories.map(([name,desc,slug])=>'<article class="card"><a href="categories/'+slug+'.html"><img src="'+("images/"+slug+"/placeholder.svg")+'" alt="'+name+'" onerror="this.style.opacity=.18"><h3>'+name+'</h3><p>شاهد الصور والتصاميم ←</p></a></article>').join("");
-</script></body></html>
+:root{--dark:#171713;--gold:#c5a36a;--gold2:#e3c993;--cream:#f7f4ee;--paper:#fffefa;--muted:#777166}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:#292820;font-family:Cairo,Tahoma,Arial,sans-serif;line-height:1.8}a{text-decoration:none;color:inherit}
+.topline{height:4px;background:linear-gradient(90deg,#8e6d38,#e5d2a8,#8e6d38)}
+header{position:sticky;top:0;z-index:10;background:#171713f5;color:#fff;padding:12px max(5%,calc((100% - 1240px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 8px 28px #0002}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold2);font-weight:800;font-size:1.13rem}.brand-mark{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:1.3rem}
+nav{display:flex;align-items:center;gap:25px;font-size:.92rem;color:#eee}nav a:hover{color:var(--gold2)}.nav-cta{background:var(--gold);color:#171713;padding:8px 18px;border-radius:3px;font-weight:800}
+.hero{min-height:570px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(20,19,16,.93) 0%,rgba(20,19,16,.82) 42%,rgba(20,19,16,.12) 100%),url('assets/hero-room.svg') center/cover no-repeat;color:white;padding:80px max(7%,calc((100% - 1180px)/2))}
+.hero-content{max-width:610px}.eyebrow{color:var(--gold2);font-weight:700;letter-spacing:2px;font-size:.9rem}.hero h1{font-size:clamp(2.5rem,5vw,4.8rem);line-height:1.25;margin:15px 0}.hero p{color:#e5e0d7;font-size:1.08rem;max-width:530px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 25px;border:1px solid var(--gold);background:var(--gold);color:#191813;font-weight:800;border-radius:3px}.btn.outline{background:transparent;color:#fff}.trust{display:flex;gap:25px;flex-wrap:wrap;margin-top:36px;color:#e1d5bd;font-size:.86rem}.trust span:before{content:'✦';color:var(--gold);margin-left:8px}
+.section{max-width:1240px;margin:auto;padding:82px 5%}.heading{text-align:center;margin-bottom:38px}.heading small{color:#997846;font-weight:800;letter-spacing:1px}.heading h2{font-size:2.25rem;margin:5px 0}.heading p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}.card{position:relative;background:var(--paper);border:1px solid #e8e0d2;overflow:hidden;transition:transform .25s,box-shadow .25s}.card:hover{transform:translateY(-7px);box-shadow:0 18px 35px #352a171c}.card .photo{height:190px;overflow:hidden;background:#e7dece}.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.card:hover img{transform:scale(1.06)}.card-body{padding:13px 17px 18px}.card h3{font-size:1.12rem;margin:0}.card p{font-size:.82rem;color:var(--muted);margin:3px 0 8px}.more{font-size:.85rem;color:#96713e;font-weight:800}
+.banner{background:#201f1a;color:#fff;padding:48px 5%;text-align:center}.banner h2{font-size:1.8rem;margin:0 0 6px}.banner p{color:#d2cabb;margin:0 0 18px}
+.about{background:#eee8dd}.about-inner{max-width:920px;margin:auto;text-align:center;padding:72px 6%}.about h2{font-size:2rem;margin:0 0 10px}.about p{color:#625d53}
+footer{background:#171713;color:#eee;padding:35px 6%;text-align:center}.foot-brand{color:var(--gold2);font-size:1.2rem;font-weight:800}.foot-meta{color:#c9c0b1;font-size:.9rem}footer .btn{margin:12px auto}footer small{display:block;color:#a9a294;margin-top:18px}
+@media(max-width:950px){.grid{grid-template-columns:repeat(3,1fr)}header{padding:12px 4%}.hero{min-height:510px}}
+@media(max-width:620px){header{position:relative;justify-content:center;flex-direction:column;gap:8px}nav{gap:16px;font-size:.82rem}.nav-cta{padding:6px 12px}.hero{min-height:530px;padding:55px 7%;background-position:58% center}.hero h1{font-size:2.6rem}.hero p{font-size:.96rem}.section{padding:55px 5%}.heading h2{font-size:1.8rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card .photo{height:145px}.card-body{padding:10px}.card h3{font-size:1rem}.trust{gap:10px;font-size:.76rem}}
+</style></head><body><div class="topline"></div>
+<header><a class="brand" href="index.html"><span class="brand-mark">م</span><span>مستورة العتيبي للمفروشات</span></a><nav><a href="#categories">الأقسام</a><a href="#about">عن المتجر</a><a href="#contact">اتصل بنا</a><a class="nav-cta" href="https://wa.me/966503690572">اطلب الآن</a></nav></header>
+<main><section class="hero"><div class="hero-content"><div class="eyebrow">لمسة فخامة لكل زاوية</div><h1>بيتك يستحق<br>الأجمل دائماً</h1><p>اكتشف تشكيلة المفروشات والأثاث التي تجمع بين الراحة والأناقة، بتفاصيل تصنع فرقاً في منزلك.</p><div class="actions"><a class="btn" href="#categories">اكتشف منتجاتنا</a><a class="btn outline" href="https://wa.me/966503690572">تواصل عبر واتساب</a></div><div class="trust"><span>تصاميم أنيقة</span><span>خيارات متنوعة</span><span>خدمة في الرياض</span></div></div></section>
+<section class="section" id="categories"><div class="heading"><small>تسوق حسب القسم</small><h2>اكتشف مجموعتنا</h2><p>تفاصيل مختارة لتكمل جمال منزلك</p></div><div class="grid" id="categoryGrid"></div></section>
+<section class="banner"><h2>نساعدك تختار ما يناسب منزلك</h2><p>تواصل معنا للاستفسار عن المنتجات والتفاصيل.</p><a class="btn" href="https://wa.me/966503690572">تحدث معنا الآن</a></section>
+<section class="about" id="about"><div class="about-inner"><h2>مستورة العتيبي للمفروشات</h2><p>وجهتكم للمفروشات والأثاث الأنيق في الرياض. نسعد بخدمتكم ومساعدتكم في اختيار ما يضيف الراحة والجمال إلى منزلكم.</p></div></section></main>
+<footer id="contact"><div class="foot-brand">مستورة العتيبي للمفروشات</div><div class="foot-meta">الرياض · حي المهدية</div><a class="btn" href="https://wa.me/966503690572">واتساب 0503690572</a><small>© 2027 مستورة العتيبي للمفروشات — جميع الحقوق محفوظة</small></footer>
+<script>const categories=[["مساند","مساند","pillows"],["جلسات","جلسات","majlis"],["كنب","كنب","sofas"],["كراسي","كراسي","chairs"],["ستائر","ستائر","curtains"],["سرير","سرير","beds"],["طاولات","طاولات","tables"],["مخدات","مخدات","cushions"],["مراكي","مراكي","armrests"],["رول ستائر","رول ستائر","roller-blinds"]];document.getElementById("categoryGrid").innerHTML=categories.map(([name,desc,slug])=>'<article class="card"><a href="categories/'+slug+'.html"><div class="photo"><img loading="lazy" src="images/'+slug+'/placeholder.svg" alt="'+name+'"></div><div class="card-body"><h3>'+name+'</h3><p>اكتشف التصاميم المتاحة</p><span class="more">شاهد المجموعة ←</span></div></a></article>').join("");</script></body></html>
