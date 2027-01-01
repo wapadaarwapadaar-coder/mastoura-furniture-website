@@ -29,5 +29,5 @@ footer{background:#211f1b;color:#eee;text-align:center;padding:28px 15px}footer 
 <footer id="contact"><strong>مستورة العتيبي للمفروشات</strong><p>الرياض - حي المهدية</p><a class="btn" href="https://wa.me/966503690572">تواصل واتساب 0503690572</a><br><small>© مستورة العتيبي للمفروشات</small></footer>
 <script>
 const categories=[["مساند","مساند","pillows"],["جلسات","جلسات","majlis"],["كنب","كنب","sofas"],["كراسي","كراسي","chairs"],["ستاير","ستاير","curtains"],["سرير","سرير","beds"],["طاولات","طاولات","tables"],["مخدات","مخدات","cushions"],["مراكي","مراكي","armrests"],["رول ستائر","رول ستائر","roller-blinds"]];
-document.getElementById("categoryGrid").innerHTML=categories.map(([name,desc,slug])=>'<article class="card"><a href="categories/'+slug+'.html"><img src="'+(slug==="sofas"?"images/sofas/28507d41-5bfc-4bb7-ac6c-0f910e6d43a0.jpeg":"images/"+slug+"/cover.jpg")+'" alt="'+name+'" onerror="this.style.opacity=.18"><h3>'+name+'</h3><p>شاهد الصور والتصاميم ←</p></a></article>').join("");
+document.getElementById("categoryGrid").innerHTML=categories.map(([name,desc,slug])=>'<article class="card"><a href="categories/'+slug+'.html"><img src="'+("images/"+slug+"/placeholder.svg")+'" alt="'+name+'" onerror="this.style.opacity=.18"><h3>'+name+'</h3><p>شاهد الصور والتصاميم ←</p></a></article>').join("");
 </script></body></html>
